@@ -2,13 +2,13 @@ use std::io;
 
 mod models;
 mod utils;
-use crate::models::operations::*;
 use crate::models::account::*;
+use crate::models::operations::*;
 
-fn main(){
+fn main() {
     let mut accounts: Vec<Account> = Vec::new();
 
-    loop{
+    loop {
         let mut buffer = String::new();
         if let Err(e) = io::stdin().read_line(&mut buffer) {
             println!("Error: {}", e)
@@ -22,10 +22,9 @@ fn main(){
             }
         };
 
-        match exc_op(op, &mut accounts){
-            Ok(msg) => println!("{}",msg),
-            Err(e) => println!("Error: {}",e),
+        match exc_op(op, &mut accounts) {
+            Ok(msg) => println!("{}", msg),
+            Err(e) => println!("Error: {}", e),
         }
     }
 }
-
