@@ -292,7 +292,7 @@ O `<T>` indica que a função trabalha com algum tipo genérico. Não precisamos
 
 O `T` obviamente é apenas uma convenção, você pode escolher o nome que quiser. 
 
-Repare agora na assinatura: `T: PartialOrd`. Isso significa que, diferente do C em que a princípio você pode substituir `T` pelo que você quiser, aqui não aceitamos qualquer tipo: apenas aqueles que implementam o _trait_`PartialOrd`, que logo veremos que pode ser traduzido para "soente aqueles que se comportam de uma determinada maneira"
+Repare agora na assinatura: `T: PartialOrd`. Isso significa que, diferente do C em que a princípio você pode substituir `T` pelo que você quiser, aqui não aceitamos qualquer tipo: apenas aqueles que implementam o _trait_`PartialOrd`, que logo veremos que pode ser traduzido para "somente aqueles que se comportam de uma determinada maneira"
 
 Uma vantagem importante dessa abordagem é que Rust não precisa pagar um preço de desempenho por utilizar generics (um dos motivos porque o Linus Torvalds não aceitava PRs em C++, apenas C por MUUUUITOS anos no Kernel Linux), eles rodam rápido como código escrito à mão. O compilador realiza um processo chamado *monomorphization* onde durante a compilação ele gera implementações específicas para os tipos concretos utilizados, ou seja, escreve o código chato pra você.
 
