@@ -1,0 +1,5 @@
+2026-12-11T20:30:00;INFO;servidor iniciado
+2026-12-11T20:31:15;WARN;uso de memória elevado
+2026-12-11T20:32:01;ERROR;falha ao conectar ao banco
+2026-12-11T20:33:42;INFO;conexão restabelecida
+2026-12-11T20:34:10;TRACE;requisição recebidas
