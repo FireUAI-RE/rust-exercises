@@ -11,6 +11,7 @@ pub enum ParseError<'a> {
     IlogicalTime(Time, u8),     // erros lógicos (dia 32, minuto 78)
     NonExistentDay(u8, u8, u16),
     InvalidLevel(&'a str),
+    EmptyMessage,
     LogTimeLine(&'a str, &'a str),
 }
 
@@ -33,6 +34,7 @@ impl<'a> fmt::Display for ParseError<'a> {
             ParseError::InvalidLevel(wrong_level) => {
                 write!(f, "'{}' is not a valid log level", wrong_level)
             }
+            ParseError::EmptyMessage => write!(f, "the message is empty"),
             ParseError::LogTimeLine(first, last) => write!(
                 f,
                 "logs are out of order: first entry '{}' is later than the last '{}'",

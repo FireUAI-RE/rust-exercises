@@ -23,6 +23,9 @@ pub fn parse_line<'a>(line: &'a str) -> Result<LogEntry<'a>, ParseError<'a>> {
     }
     // separando a mensagem
     let message = log_args[0];
+    if message.is_empty() {
+        return Err(ParseError::EmptyMessage);
+    }
 
     // separando o nivel
     let level = parse_level(log_args[1])?;
