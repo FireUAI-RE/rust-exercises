@@ -1,0 +1,10 @@
+2026-12-11T10:00:00 ; INFO ; espaços em volta de todos os campos
+   2026-12-11T10:00:01;INFO;espaços no começo da linha
+2026-12-11T10:00:02;WARN;espaços no fim da linha   
+2026-12-11T10:00:03	;	ERROR	;	tabs em volta dos campos
+2026-12-11T10:00:04;TRACE;     
+2026-12-11 T10:00:05;INFO;espaço dentro da data/hora (inválido)
+2026-12-11T10 : 00 : 06;INFO;espaços entre hora, minuto e segundo (inválido)
+2026-12-11T10:00:07;W ARN;espaço dentro do nível (inválido)
+     
+2026-12-11T10:00:08;ERROR;linha normal depois dos testes

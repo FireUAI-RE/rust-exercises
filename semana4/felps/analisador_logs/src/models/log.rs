@@ -1,11 +1,10 @@
+#[derive(PartialEq)]
 pub enum LogLevel {
     Info,
-    Warn, 
+    Warn,
     Error,
-    Trace
+    Trace,
 }
-
-
 
 pub struct LogEntry<'a> {
     pub time_stamp: &'a str,
@@ -13,4 +12,3 @@ pub struct LogEntry<'a> {
     pub level: LogLevel,
     pub message: &'a str,
 }
-
