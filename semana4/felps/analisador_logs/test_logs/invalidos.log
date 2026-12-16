@@ -1,0 +1,16 @@
+2026-12-11T20:30:00;INFO
+
+2026-12-11 20:30:00;INFO;sem o T separando data e hora
+2026-12-11T20:30;INFO;hora sem segundos
+2026-12T20:30:00;INFO;data sem dia
+2026-12-11T20:30:00;DEBUG;nível que não existe
+2026-12-11T20:30:00;info;nível em minúsculo
+2026-12-11T25:00:00;INFO;hora 25
+2026-12-11T20:60:00;INFO;minuto 60
+2026-12-11T20:30:xx;INFO;segundo não numérico
+2026-12-11T-1:30:00;INFO;hora negativa
+2026-13-11T20:30:00;INFO;mês 13
+2026-12-00T20:30:00;INFO;dia 0
+2026-04-31T20:30:00;INFO;31 de abril
+2023-02-29T20:30:00;INFO;29 de fevereiro em ano não bissexto
+70000-12-11T20:30:00;INFO;ano maior que u16

@@ -1,0 +1,10 @@
+2026-12-11T08:00:00;INFO;servidor iniciado
+2026-12-11T08:00:05;TRACE;carregando configuração
+2026-12-11T08:01:12;INFO;conectado ao banco de dados
+2026-12-11T08:15:40;WARN;uso de memória acima de 80%
+2026-12-11T08:16:02;ERROR;timeout na requisição /api/users
+2026-12-11T08:16:03;INFO;nova tentativa de requisição
+2026-12-11T08:16:04;TRACE;GET /api/users 200
+2026-12-11T09:30:00;WARN;certificado expira em 7 dias
+2026-12-11T10:45:59;ERROR;disco cheio em /var/log
+2026-12-11T11:00:00;INFO;servidor encerrado

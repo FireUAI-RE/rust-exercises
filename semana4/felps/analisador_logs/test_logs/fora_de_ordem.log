@@ -1,0 +1,3 @@
+2026-12-11T18:00:00;INFO;este deveria ser o último
+2026-12-11T15:00:00;WARN;log no meio
+2026-12-11T12:00:00;INFO;este deveria ser o primeiro
